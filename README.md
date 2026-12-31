@@ -1,64 +1,78 @@
-# AXIS File Manager Windows
+# AXIS File Manager for Windows
 
-Двухпанельный файловый менеджер для Windows x64 с русским интерфейсом. Работает без установки.
+A portable dual-pane file manager for Windows x64. Keep two folders open side by side, unpack archives directly into the opposite pane, and preview documents and photos without leaving AXIS.
 
-**[Скачать AXIS.exe](https://github.com/citizenof1985/AXIS-File-Manager-Windows/releases/latest/download/AXIS.exe)** · [Все выпуски](https://github.com/citizenof1985/AXIS-File-Manager-Windows/releases)
+**[Download AXIS.exe for Windows x64](https://github.com/citizenof1985/AXIS-File-Manager-Windows/releases/latest/download/AXIS.exe)** · [All releases](https://github.com/citizenof1985/AXIS-File-Manager-Windows/releases)
 
-![Главное окно AXIS с двумя файловыми панелями и закреплёнными вкладками](screenshots/axis.png)
+**Interface language:** Russian. No installation required.
 
-## Начало работы
+[![AXIS with two file panes, color-coded tabs and pinned folders](screenshots/axis.png)](screenshots/axis.png)
 
-Сохраните AXIS.exe в отдельную папку, где можно записывать файлы, и запустите программу. При закрытии AXIS сохранит настройки и открытые вкладки в AXIS.xml рядом с программой. Чтобы обновить AXIS, закройте его и замените только EXE-файл.
+## Getting started
 
-## Возможности
+1. Save **AXIS.exe** in a folder where you can create files, then run it.
+2. Open a folder in each pane. Right-click files to select them, or hold the right mouse button and drag across several rows.
+3. Press **F5** to copy the selection to the other pane or **F6** to move it. Press **F1** for help.
 
-- Две панели с цветными вкладками. Перетаскивайте вкладки мышью, чтобы изменить порядок. Закрепите вкладку через правую кнопку, чтобы сохранить путь и защитить её от закрытия.
-- Выделение правой кнопкой мыши, копирование и перемещение между панелями, работа с буфером обмена Windows.
-- Подсчёт размеров папок, создание ZIP, просмотр и распаковка ZIP, 7z и RAR.
-- Встроенный просмотр фотографий, PDF, HTML, TXT, DOC и DOCX. В PDF доступны развороты и непрерывная прокрутка. Вёрстка сложных документов Word может отличаться от оригинала.
-- Восемь цветовых схем и светлый фон для чтения.
+When you close AXIS, it saves your settings and open tabs in **AXIS.xml** next to the executable. To update, close AXIS and replace only **AXIS.exe**. Keep your XML file.
 
-## Интерфейс и просмотр файлов
+## Working with files
 
-### Цветовые схемы
+| Feature | What you can do |
+|---|---|
+| Tabs | Drag tabs to reorder them. Right-click a tab to pin it and protect its location from navigation and accidental closure. |
+| File operations | Drag files between panes or use the Windows clipboard to copy and paste files from File Explorer. |
+| Folder sizes | Calculate the size of every folder in the active pane. |
+| Archives | Create ZIP archives from a selection. Browse ZIP, 7z and RAR archives and drag items to the other pane to extract them. |
+| Documents | Read PDF, HTML, TXT, DOC and DOCX files. Complex Word layouts may differ from the original. HTML preview requires Microsoft Edge WebView2 Runtime. |
+| Appearance | Cycle through eight color schemes or switch to a light background for reading. |
 
-Кнопка **Стиль** переключает темы по кругу. На снимке можно сравнить «Янтарь», «Балтику», «Хвою» и «Аметист».
+## Screenshots
 
-![Четыре цветовые схемы AXIS на примере одной папки](screenshots/themes.png)
+Select any screenshot to open it at full size. The examples use sample folders, documents and correspondence.
 
-### PDF в режиме разворота
+### PDF spreads
 
-![Две соседние страницы журнала в просмотрщике AXIS](screenshots/pdf.png)
+View facing pages together for magazines and books. Switch to continuous scrolling for longer documents.
 
-### Фотографии и цветовые профили
+[![Two facing pages of a travel magazine in the AXIS PDF viewer](screenshots/pdf.png)](screenshots/pdf.png)
 
-![Просмотр фотографии с выбором профилей снимка и монитора](screenshots/photo.png)
+### Photos and color profiles
 
-[«Космические скалы» в туманности Киля](https://science.nasa.gov/asset/webb/cosmic-cliffs-in-the-carina-nebula-nircam-image/) · NASA, ESA, CSA, STScI
+Zoom in, rotate the image, or choose separate color profiles for the image and the monitor.
 
-### Просмотр почты в разрабатываемой версии
+[![The AXIS photo viewer with image and monitor profile controls](screenshots/photo.png)](screenshots/photo.png)
 
-AXIS открывает письма EML и MSG без запуска Outlook. В [первом выпуске](https://github.com/citizenof1985/AXIS-File-Manager-Windows/releases/tag/release-1) эта функция ещё недоступна.
+Image credit — [Cosmic Cliffs in the Carina Nebula](https://science.nasa.gov/asset/webb/cosmic-cliffs-in-the-carina-nebula-nircam-image/) · NASA, ESA, CSA, STScI.
 
-![Демонстрационное письмо с иллюстрацией и таблицей маршрута](screenshots/mail.png)
+### Color schemes and email preview
 
-## Клавиши
+| Four of the eight color schemes | Email viewer · development preview |
+|:---:|:---:|
+| [![Amber, Baltic, Pine and Amethyst color schemes](screenshots/themes.png)](screenshots/themes.png) | [![Sample email with an embedded illustration and a schedule table](screenshots/mail.png)](screenshots/mail.png) |
 
-| Клавиша | Действие |
-| --- | --- |
-| F1 | Справка |
-| Tab | Сменить панель |
-| Ctrl+T / Ctrl+W | Открыть / закрыть вкладку |
-| F3 | Просмотр |
-| F5 / F6 | Копировать / переместить |
-| F11 | Полноэкранный просмотр |
-| Esc | Выйти из просмотра или отменить действие |
+The development build opens EML and MSG files without Outlook. External images stay blocked until you choose to load them for that message. Email preview is not included in the [first release](https://github.com/citizenof1985/AXIS-File-Manager-Windows/releases/tag/release-1).
 
-Для просмотра HTML используется Microsoft Edge WebView2 Runtime. В этом репозитории публикуются готовые сборки без исходного кода AXIS.
+## Keyboard shortcuts
 
-## Компоненты
+| Key | Action |
+|---|---|
+| F1 | Open Help |
+| Tab | Switch panes |
+| Ctrl+T / Ctrl+W | Open or close a tab |
+| F2 | Rename a file or folder |
+| F3 | Preview a file |
+| F5 / F6 | Copy or move the selection |
+| F7 | Create a folder |
+| F8 | Delete the selection |
+| F11 | Toggle full-screen preview |
+| Esc | Leave the viewer or cancel an action |
 
-В AXIS используется 7-Zip (7z.dll), © Игорь Павлов. [Исходный код и лицензии 7-Zip](https://www.7-zip.org/download.html). Цветовые профили [Compact ICC Profiles](https://github.com/saucecontrol/Compact-ICC-Profiles) распространяются по CC0.
+## Downloads and licenses
+
+Choose **AXIS.exe** under **Assets** on the [releases page](https://github.com/citizenof1985/AXIS-File-Manager-Windows/releases). GitHub’s automatic “Source code” archives contain only the files for this page.
+
+AXIS uses [7-Zip](https://www.7-zip.org/download.html) (7z.dll), © Igor Pavlov, and Microsoft Edge WebView2. The [Compact ICC Profiles](https://github.com/saucecontrol/Compact-ICC-Profiles) are distributed under CC0. Third-party notices are reproduced below.
 
 <details><summary>SevenZip\License.txt</summary>
 
