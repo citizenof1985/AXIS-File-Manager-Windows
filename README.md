@@ -4,7 +4,7 @@ A portable dual-pane file manager for Windows x64. Keep two folders open side by
 
 **[Download AXIS.exe for Windows x64](https://github.com/citizenof1985/AXIS-File-Manager-Windows/releases/latest/download/AXIS.exe)** · [All releases](https://github.com/citizenof1985/AXIS-File-Manager-Windows/releases)
 
-**Interface language:** Russian. No installation required.
+**English and Russian** · No installation required. Select **EN** in the upper-right corner to switch to English or **RU** to switch back.
 
 [![AXIS with two file panes, color-coded tabs and pinned folders](screenshots/axis.png)](screenshots/axis.png)
 
@@ -12,9 +12,9 @@ A portable dual-pane file manager for Windows x64. Keep two folders open side by
 
 1. Save **AXIS.exe** in a folder where you can create files, then run it.
 2. Open a folder in each pane. Right-click files to select them, or hold the right mouse button and drag across several rows.
-3. Press **F5** to copy the selection to the other pane or **F6** to move it. Press **F1** for help.
+3. Press **F5** to copy the selection to the other pane or **F6** to move it. Click **?** or press **F1** for help.
 
-When you close AXIS, it saves your settings and open tabs in **AXIS.xml** next to the executable. To update, close AXIS and replace only **AXIS.exe**. Keep your XML file.
+When you close AXIS, it saves your language, folder colors and open tabs in **AXIS.xml** next to the executable. To update, close AXIS and replace only **AXIS.exe**. Keep your XML file.
 
 ## Working with files
 
@@ -22,6 +22,8 @@ When you close AXIS, it saves your settings and open tabs in **AXIS.xml** next t
 |---|---|
 | Tabs | Drag tabs to reorder them. Right-click a tab to pin it and protect its location from navigation and accidental closure. |
 | File operations | Drag files between panes or use the Windows clipboard to copy and paste files from File Explorer. |
+| Folder colors | Hold the right mouse button on a selected folder for half a second, then choose **Folder color**. Pick one of eight colors or **Default** to reset. Colors apply to all selected folders in AXIS only. |
+| Email | Open EML and MSG files without Outlook. Preview tables, embedded images and formatted text. |
 | Folder sizes | Calculate the size of every folder in the active pane. |
 | Archives | Create ZIP archives from a selection. Browse ZIP, 7z and RAR archives and drag items to the other pane to extract them. |
 | Documents | Read PDF, HTML, TXT, DOC and DOCX files. Complex Word layouts may differ from the original. HTML preview requires Microsoft Edge WebView2 Runtime. |
@@ -47,11 +49,11 @@ Image credit — [Cosmic Cliffs in the Carina Nebula](https://science.nasa.gov/a
 
 ### Color schemes and email preview
 
-| Four of the eight color schemes | Email viewer · development preview |
+| Four of the eight color schemes | Email viewer |
 |:---:|:---:|
 | [![Amber, Baltic, Pine and Amethyst color schemes](screenshots/themes.png)](screenshots/themes.png) | [![Sample email with an embedded illustration and a schedule table](screenshots/mail.png)](screenshots/mail.png) |
 
-The development build opens EML and MSG files without Outlook. External images stay blocked until you choose to load them for that message. Email preview is not included in the [first release](https://github.com/citizenof1985/AXIS-File-Manager-Windows/releases/tag/release-1).
+AXIS blocks external images by default. Choose **Show images** to load external HTTPS images for the current email only. This can reveal your IP address and the fact that you opened the message to the image host.
 
 ## Keyboard shortcuts
 
